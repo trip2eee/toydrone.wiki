@@ -1,6 +1,6 @@
 # Circuit Design
 
-1. ## Controller
+## 1. Controller
 The controller to be used is Arduino NANO 33 BLE. The board has the following on-board features, which are of my interest.
 
 * ARM Cortex-M4F (64MHz, FPU)
