@@ -9,7 +9,7 @@ The controller to be used is Arduino NANO 33 BLE. The board has the following on
 * Operating voltage of 3.3V
 * Small form factor: 45x18mm
 
-I'm not considering software optimization using fixed point arithmetic. Therefore Arudino 33 IoT which hosts ARM Cortex-M0 (without FPU) is not chosen for this project.
+I'm not considering software optimization using fixed point arithmetic. Therefore Arudino 33 IoT which hosts ARM Cortex-M0 (without FPU) is not selected for this project.
 
 
 
