@@ -5,7 +5,7 @@ The controller to be used is Arduino NANO 33 BLE. The board has the following on
 
 * ARM Cortex-M4F (64MHz, FPU) [Datasheet](https://content.arduino.cc/assets/Nano_BLE_MCU-nRF52840_PS_v1.1.pdf)
 * Bluetooth 5 transceiver
-* 9 axis inertial measurement unit (IMU) - accelerometer, gyroscope, and magnetometer. [Datasheet](https://www.st.com/resource/en/datasheet/lsm9ds1.pdf) [LSM9DS3 Lib](https://www.arduino.cc/en/Reference/ArduinoLSM9DS1) 
+* 9 axis inertial measurement unit (IMU) - accelerometer, gyroscope, and magnetometer. [Datasheet](https://www.st.com/resource/en/datasheet/lsm9ds1.pdf) [Arduino Lib](https://www.arduino.cc/en/Reference/ArduinoLSM9DS1) 
 * Operating voltage of 3.3V
 * Small form factor: 45x18mm
 
