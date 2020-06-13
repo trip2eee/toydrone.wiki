@@ -55,5 +55,6 @@ DFR0568: https://www.devicemart.co.kr/goods/view?no=1386291
 * Size: 17x13mm
 
 
-## 5. BOM
+## 5. Circuit Design Tool
+Cadence OrCAD Capture CIS Lite 17.2-2016
 
