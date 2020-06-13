@@ -1,29 +1,19 @@
 # Circuit Design
 
 ## 1. Controller
-The controller to be used is [Arduino NONO 33 BLE](https://store.arduino.cc/usa/nano-33-ble). The board has the following on-board features of my interest.
+The controller to be used is [Arduino NONO 33 BLE Sense](https://store.arduino.cc/usa/nano-33-ble-sense). The board has the following on-board features of my interest.
 
 * ARM Cortex-M4F (64MHz, FPU) [Datasheet](https://content.arduino.cc/assets/Nano_BLE_MCU-nRF52840_PS_v1.1.pdf)
 * Bluetooth 5 transceiver
 * 9 axis inertial measurement unit(IMU) LSM9DS1 - accelerometer, gyroscope, and magnetometer. [Datasheet](https://www.st.com/resource/en/datasheet/lsm9ds1.pdf) [Arduino Lib](https://www.arduino.cc/en/Reference/ArduinoLSM9DS1)
+* Barometer: LPS22HB ([Datasheet](https://content.arduino.cc/assets/Nano_BLE_Sense_lps22hb.pdf))
 * Operating voltage of 3.3V
 * Small form factor: 45x18mm
 
-I'm not considering software optimization using fixed point arithmetic. Therefore Arudino 33 IoT which hosts ARM Cortex-M0 (without FPU) is not selected for this project.
+Absolute pitch and roll angle can be obtained from accelerometer. We can also read absolute yaw angle from magnetometer. Gyroscope yields pitch, yaw and roll rates. Absolute altitude can be computed based on pressure from barometer.
 
-## 2. Sensors
-As mentioned the target controller board has on-board IMU sensor. Absolute pitch and roll angle can be obtained from accelerometer. We can also read absolute yaw angle from magnetometer. Gyroscope yields pitch, yaw and roll rates. One more sensor required for hovering might be barometer for measuring absolute height.
 
-The barometer I will use is Bosch BMP180 ([Datasheet](http://www.jkelec.co.kr/img/sensors/manual/bmp180_gy68/bmp180_ds.pdf)) Though Arduino NANO 33 BLE **Sense** has on-board barometer, it's quite more expensive than Arduino NANO 33 BLE. Therefore, BLE Sense is out of my interest.
-Specifications of BMP180 is as follows.
-* The sensor delivers uncompensated value of pressure and temperature.
-* Operating voltage: 3.3V
-* Interface: I2C
-
-The datasheet describes computation of altitude based on temperature and pressure.
-Arduino NANO 33 BLE has one I2C channel. SDA and SCL are mapped to external pin 8 and 9 ([Pinout](https://content.arduino.cc/assets/Pinout-NANOble_latest.pdf)).
-
-## 3. Motor
+## 2. Motor
 Motor & Propeller
 * SZH-GNP085: https://www.devicemart.co.kr/goods/view?no=1329591
 * Operating voltage: 3.4V
@@ -40,7 +30,7 @@ Motor Driver
 * Size: 24.7 x 21 x 5mm
 * Mounting hole diameter: 2mm
 
-## 4. Power
+## 3. Power
 Lithium Polymer(LiPo) battery will be used. 
 * Battery: TW102050 (https://www.devicemart.co.kr/goods/view?no=1376863)
 * Charging module: SZH-EK027 (https://www.devicemart.co.kr/goods/view?no=1278837)
@@ -55,6 +45,6 @@ DFR0568: https://www.devicemart.co.kr/goods/view?no=1386291
 * Size: 17x13mm
 
 
-## 5. Circuit Design Tool
+## 4. Circuit Design Tool
 Cadence OrCAD Capture CIS Lite 17.2-2016
 
