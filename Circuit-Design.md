@@ -16,6 +16,6 @@ I'm not considering software optimization using fixed point arithmetic. Therefor
 ## 3. Motor Drive
 
 ## 4. Sensors
-As mentioned the target controller board has on-board IMU sensor ([Datasheet](https://www.st.com/resource/en/datasheet/lsm9ds1.pdf) [Arduino Lib](https://www.arduino.cc/en/Reference/ArduinoLSM9DS1))
+As mentioned the target controller board has on-board IMU sensor. Absolute pitch and roll angle can be obtained from accelerometer. We can also read absolute yaw angle from magnetometer. Gyroscope yields pitch, yaw and roll rates. One more sensor required for hovering might be barometer for measuring absolute height.
 
-
+The barometer I will use is Bosch BMP180 ([Datasheet](http://www.jkelec.co.kr/img/sensors/manual/bmp180_gy68/bmp180_ds.pdf))
