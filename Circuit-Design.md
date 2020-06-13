@@ -1,7 +1,7 @@
 # Circuit Design
 
 ## 1. Controller
-The controller to be used is Arduino NANO 33 BLE. The board has the following on-board features of my interest.
+The controller to be used is [Arduino NONO 33 BLE](https://store.arduino.cc/usa/nano-33-ble). The board has the following on-board features of my interest.
 
 * ARM Cortex-M4F (64MHz, FPU) [Datasheet](https://content.arduino.cc/assets/Nano_BLE_MCU-nRF52840_PS_v1.1.pdf)
 * Bluetooth 5 transceiver
@@ -11,5 +11,11 @@ The controller to be used is Arduino NANO 33 BLE. The board has the following on
 
 I'm not considering software optimization using fixed point arithmetic. Therefore Arudino 33 IoT which hosts ARM Cortex-M0 (without FPU) is not selected for this project.
 
+## 2. Power
+
+## 3. Motor Drive
+
+## 4. Sensors
+As mentioned in controller, 
 
 
