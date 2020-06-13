@@ -23,9 +23,27 @@ Specifications of BMP180 is as follows.
 The datasheet describes computation of altitude based on temperature and pressure.
 Arduino NANO 33 BLE has one I2C channel. SDA and SCL are mapped to external pin 8 and 9 ([Pinout](https://content.arduino.cc/assets/Pinout-NANOble_latest.pdf)).
 
-## 3. Motor Drive
+## 3. Motor
+Motor & Propeller
+* SZH-GNP085: https://www.devicemart.co.kr/goods/view?no=1329591
+* Operating voltage: 3.4V
+* Rated Current: 800mA
+* 34000 RPM
+* Propeller length: 75mm
+
+Motor Driver
+* SZH-MDBL-010: https://www.devicemart.co.kr/goods/view?no=1327609
+* Supply voltage: 2~10V
+* Signal input voltage: 1.8~7V
+* Dual 1.5A * 2
+* Peak current 2.5A
+* Size: 24.7 x 21 x 5mm
+* Mounting hole diameter: 2mm
+
+
 
 
 ## 4. Power
 
+## 5. BOM
 
