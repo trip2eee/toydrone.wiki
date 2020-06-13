@@ -3,7 +3,7 @@
 ## 1. Controller
 The controller to be used is Arduino NANO 33 BLE. The board has the following on-board features of my interest.
 
-* ARM Cortex-M4F (64MHz, FPU)
+* ARM Cortex-M4F (64MHz, FPU) [Datasheet](https://content.arduino.cc/assets/Nano_BLE_MCU-nRF52840_PS_v1.1.pdf)
 * Bluetooth 5 transceiver
 * 9 axis inertial measurement unit (IMU) - accelerometer, gyroscope, and magnetometer.
 * Operating voltage of 3.3V
