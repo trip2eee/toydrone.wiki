@@ -45,7 +45,7 @@ Lithium Polymer(LiPo) battery will be used.
 * Battery: TW102050 (https://www.devicemart.co.kr/goods/view?no=1376863)
 * Charging module: SZH-EK027 (https://www.devicemart.co.kr/goods/view?no=1278837)
 
-The output voltage is 3.7V. However the output is about 4.2V when it's fully charged and this output exceeds tolerance Arduino NANO 33 (max supply voltage: 3.9V).
+The output voltage is 3.7V. However the output is about 4.2V when it's fully charged and this output exceeds the tolerance of Arduino NANO 33 (max supply voltage: 3.9V).
 To protect the controller board, the voltage has to be dropped up to 3.3V. The internal switching regulator, however, requires about 5V to generate 3.3V output. Therefore, LiPO battery cannot be used directly for the power of the controller board. Remaining option is to use DC-DC step up/step down module.
 
 DFR0568: https://www.devicemart.co.kr/goods/view?no=1386291
