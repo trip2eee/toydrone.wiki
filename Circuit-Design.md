@@ -1,3 +1,3 @@
-### Circuit Design
+# Circuit Design
 
 1. ## Target Processor
