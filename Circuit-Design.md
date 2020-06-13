@@ -14,8 +14,8 @@ I'm not considering software optimization using fixed point arithmetic. Therefor
 ## 2. Sensors
 As mentioned the target controller board has on-board IMU sensor. Absolute pitch and roll angle can be obtained from accelerometer. We can also read absolute yaw angle from magnetometer. Gyroscope yields pitch, yaw and roll rates. One more sensor required for hovering might be barometer for measuring absolute height.
 
-The barometer I will use is Bosch BMP180 ([Datasheet](http://www.jkelec.co.kr/img/sensors/manual/bmp180_gy68/bmp180_ds.pdf))
-Specifications of my interest is as follows
+The barometer I will use is Bosch BMP180 ([Datasheet](http://www.jkelec.co.kr/img/sensors/manual/bmp180_gy68/bmp180_ds.pdf)) Though Arduino NANO 33 BLE **Sense** has on-board barometer, it's quite more expensive than Arduino NANO 33 BLE. Therefore, BLE Sense is out of my interest.
+Specifications of BMP180 is as follows.
 * The sensor delivers uncompensated value of pressure and temperature.
 * Operating voltage: 3.3V
 * Interface: I2C
