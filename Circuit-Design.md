@@ -7,5 +7,9 @@ The controller to be used is Arduino NANO 33 BLE. The board has the following on
 * Bluetooth 5 transceiver
 * 9 axis inertial measurement unit (IMU) - accelerometer, gyroscope, and magnetometer.
 * Operating voltage of 3.3V
+* Small form factor: 45x18mm
+
+I'm not considering software optimization using fixed point arithmetic. Therefore Arudino 33 IoT which hosts ARM Cortex-M0 (without FPU) is not chosen for this project.
+
 
 
