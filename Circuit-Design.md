@@ -20,6 +20,9 @@ Specifications of my interest is as follows
 * Operating voltage: 3.3V
 * Interface: I2C
 
+The datasheet describes computation of altitude based on temperature and pressure.
+Arduino NANO 33 BLE has one I2C channel. SDA and SCL are mapped to external pin 8 and 9 ([Pinout](https://content.arduino.cc/assets/Pinout-NANOble_latest.pdf)).
+
 ## 3. Motor Drive
 
 
