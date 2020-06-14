@@ -21,6 +21,7 @@ Absolute altitude cannot be measured by sensors included in Arduino NANO 33 BLE.
 Therefore, I decided to use the following ultrasonic sensor.
 * Operating voltage: 3~5V
 * Range: 2cm~40cm at 3.3V.
+* Accuracy: 1cm (not confirmed).
 * SZH-USBC-004: https://www.devicemart.co.kr/goods/view?no=1323062
 
 ## 3. Motor
@@ -46,13 +47,11 @@ Lithium Polymer(LiPo) battery will be used.
 * Charging module: SZH-EK027 (https://www.devicemart.co.kr/goods/view?no=1278837)
 
 The output voltage is 3.7V. However the output is about 4.2V when it's fully charged and this output exceeds the tolerance of Arduino NANO 33 (max supply voltage: 3.9V).
-To protect the controller board, the voltage has to be dropped up to 3.3V. The internal switching regulator, however, requires about 5V to generate 3.3V output. Therefore, LiPO battery cannot be used directly for the power of the controller board. Remaining option is to use DC-DC step up/step down module.
+The internal switching regulator has drop out voltage of about 1V (not confirmed). Therefore, 4.3V or higher voltage has to be supplied to the regulator to generate 3.3V output.
 
-DFR0568: https://www.devicemart.co.kr/goods/view?no=1386291
-* Input voltage: 2.5~15V
-* Output voltage: 3.3V
-* Maximum output current: 600mA
-* Size: 17x13mm
+Therefore, I found linear regulator with low dropout voltage (TLV70033DDCT [Datasheet](https://www.ti.com/lit/ds/slvsa00e/slvsa00e.pdf)).
+TLV70033DDCT: https://www.devicemart.co.kr/goods/view?no=6907953
+* Voltage dropout: 0.25V @ 200mA
 
 
 ## 5. Circuit Design Tool
