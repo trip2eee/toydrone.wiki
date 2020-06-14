@@ -50,7 +50,7 @@ The output voltage is 3.7V. However the output is about 4.2V when it's fully cha
 The internal switching regulator has drop out voltage of about 1V (not confirmed). Therefore, 4.3V or higher voltage has to be supplied to the regulator to generate 3.3V output.
 
 To convert 3.7V into 3.3V, An additional regulator with very low dropout voltage (TLV70033DDCT [Datasheet](https://www.ti.com/lit/ds/slvsa00e/slvsa00e.pdf)).
-TLV70033DDCT: https://www.devicemart.co.kr/goods/view?no=6907953
+* TLV70033DDCT: https://www.devicemart.co.kr/goods/view?no=6907953
 * Input: Vin >= Vout + 0.3V ~ 5.5V (max, recommended)
 * Voltage dropout: 0.25V @ 200mA
 * Output: 3.3V (fixed)
